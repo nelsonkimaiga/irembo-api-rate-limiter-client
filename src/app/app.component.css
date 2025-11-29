@@ -1,0 +1,9 @@
+.success {
+    background-color: #e6ffe6;
+    color: #008000;
+}
+
+.error {
+    background-color: #ffe6e6;
+    color: #cc0000;
+}
